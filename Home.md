@@ -8,5 +8,5 @@ Ever since I am using some of my free time to learn the basics of other programm
 1. [App01: LabClass](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/app01-LabClass)
 2. [App02: Ticket Machine](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/app02-TicketMachine)
 3. [App03: Student Grades](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App03)
-4. [App04: Stock Management]()
+4. [App04: Stock Management](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App04)
 ## Course Work Assessment Part B
