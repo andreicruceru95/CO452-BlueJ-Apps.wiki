@@ -13,6 +13,7 @@ Edit your copy of **App02-ticketmachine** as a starting point and make it more r
 4. Add methods to the TicketMachine so that a user can insert 10p, 20, £1.00 and £2.00 coins.  
 5. After each coin is inserted the machine should display the amount entered and the current balance.
 ### Required Testing
+[Testing](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app02-ticketmachine/TicketMachineTesting.txt)
 Create a TicketMachine and use it to purchase all three tickets.  Make sure that your tests include trying to purchase a ticket with too little money inserted, and also with too much money inserted.  Show that excess money can be refunded.  Use the terminal window to record your tests.
 ### Design
 ![App02 Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App02-classes.jpg)
