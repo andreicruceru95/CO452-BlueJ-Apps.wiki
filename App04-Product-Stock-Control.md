@@ -22,7 +22,7 @@ You must create a StockManager object that can be called stock, or manager.  The
 ### Printing all the stock
 ![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
 ## Design
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
+![Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app04-products/StockManagement.jpg)
 ## UML Design
 ![UML Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app04-products/UML-Diagram.JPG)
 ## Testing
