@@ -7,6 +7,6 @@ Ever since I am using some of my free time to learn the basics of other programm
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/app01-LabClass)
 2. [App02: Ticket Machine](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/app02-TicketMachine)
-3. [App03: Student Grades](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App03)
-4. [App04: Stock Management](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App04)
+3. [App03: Student Grades](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App03-Student-Grades)
+4. [App04: Stock Management](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App04-Product-Stock-Control)
 ## Course Work Assessment Part B
