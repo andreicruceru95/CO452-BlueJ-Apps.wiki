@@ -10,3 +10,5 @@ Ever since I am using some of my free time to learn the basics of other programm
 3. [App03: Student Grades](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App03-Student-Grades)
 4. [App04: Stock Management](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App04-Product-Stock-Control)
 ## Course Work Assessment Part B
+5. [App05: Product Stock Application](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App05:-Product-Stock-Application)
+6. [App06: Zuul Game Console Application](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/wiki/App06:-Zuul-Game-Console-Application)
