@@ -7,7 +7,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
+![Class Diagram]https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
 
 ## Requirements
 ### Feature Stage 1 - User Output   
@@ -33,12 +33,12 @@ Once the basic menu is working then extend the menu to offer the following addit
 8. **Quit** the application
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
 ### UML: Class Diagram (10 marks)
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
-*The student must replace this UML diagram with their own class diagram!*
+![UML: Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/Top-Level%20Package-full.png)   
+
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -65,13 +65,29 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Test Add Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/add-method.txt)   
+[Test Rename Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/rename.txt)
+[Test Remove Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/remove.txt)
+[Test Deliver Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/deliver.txt)
+[Test Sell Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/sell.txt)
+[Test Print Low Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-low.txt)
+[Test Re-Stock Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/re-stock.txt)
+[Test Check Quantity Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/check-quantity.txt)
+[Test Print and Sort Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-and-sort-all-products.txt)
+[Test Basket ](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/basket-functions.txt)
+[Test Search Functions](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/search-functions.txt)
+
 
 ## Evaluation (10  Marks)
 
-*The student must write a simple evaluation which includes 5 suggested improvements*
-
+<strong>Five Improvements:</strong>
+<ol>
+<li>Add <strong>prices</strong> to each product</li>
+<li>Create an <strong>Invoice</strong> class, that will calculate the price, VAT and total price for each order. <strong>Round</strong> the total price to two decimals. Invoice No. will be a <strong>random</strong> six figures number.</li>
+<li>Create a <strong>Customers</strong> class representing a <strong>list</strong> of customer names that buy products</li>
+<li>Create a <strong>Purchase History</strong> class which contains a <strong>Hash Map</strong> of objects of Invoices and customers. Each Invoice can be attributed to a customer as key-value.</li>
+<li>Create a <strong>Supplier</strong> class that will contain a <strong>Hash Map</strong> of Supplier names and <strong>products</strong>. Whenever we deliver a product, the Supplier will send an invoice. Whenever we add a product to our stock, we must provide a supplier name, and add both to the Hash Map.</li>
+</ol>
 
 
 
