@@ -80,7 +80,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 <h2><strong>Testing Files</strong> </h2>  
 
-[Test Add Product](https://github.com/andreicruceru95/Andr``eiCruceru-BlueJ/blob/master/app05-stock/testing/add-method.txt)<br>
+[Test Add Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/add-method.txt)<br>
 [Test Rename Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/rename.txt)<br>
 [Test Remove Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/remove.txt)<br>
 [Test Deliver Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/deliver.txt)<br>
@@ -96,7 +96,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 ## Evaluation (10  Marks)
 
 <h2><strong>Five Improvements:</strong></h2>
-<ol>``
+<ol>
 <li>Add <strong>prices</strong> to each product</li>
 <li>Create an <strong>Invoice</strong> class, that will calculate the price, VAT and total price for each order. <strong>Round</strong> the total price to two decimals. Invoice No. will be a <strong>random</strong> six figures number.</li>
 <li>Create a <strong>Customers</strong> class representing a <strong>list</strong> of customer names that buy products</li>
