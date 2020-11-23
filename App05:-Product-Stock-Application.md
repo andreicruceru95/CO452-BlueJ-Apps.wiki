@@ -45,23 +45,38 @@ Once the basic menu is working then extend the menu to offer the following addit
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message |  | |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = auto,<br/> Name = "Samsung Galaxy Ultra" | Product added | Success | |
+| 02 | Add Product | id = 123,<br/> Name = "Samsung Galaxy S20" | Product added| Success | |
+| 03 | Add Product | id = auto,<br/> Name = "Apple iPhone 11" | Product added | Success  | |> > 
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Success  | |
+| 05 | Add Product | id = abc,<br/> Name = "Motorola G9 Plus" | Error Message | Not a number | |
+| 06 | Add Product<br/>(duplicate ID) | id = 21,<br/> name = "Google Pixel 5" | Error Message | id already used | |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Cannot leave blank | |
+| 08 | Remove Product | id = 21| Product removed | Success  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product doesn't exist | |
+| 10 | Print All Products | Print stock | All products listed | Success  | |
+| 11 | Deliver Product | id = 22,<br/> amount = 8 | quantity = 8 | Success | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Attempt to restock with a non positive number | |
+| 13 | Sell Product | id = 22,<br/> amount = 2 | quantity = 6 | Sold products | |   
+| 14 | Sell Product<br/>(> stock) | id = 23,<br/> amount = 10 | quantity = 0 | Sold remaining stock| |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 24,<br/> quantity = -2 | Error Message | Cannot use a negative number | |   
+| 16 | Search Product | name = "Sams" | 2 Product Listed | 2 Product Listed | |
+| 17 | Search Product | id= 26 | Product 26 Listed | Product 26 Listed | |
+| 18 | Search Product | id = 112 | Error message | Product not found! | |
+| 19 | Low Stock | amount = 5 | 6 Products Listed | 6 Products listed | |
+| 20 | Re-stock | automatic process | Low stock products re-stocked | Success | |
+| 21 | Add Product to cart | id = 25 <br/> amount = 3 | Product added | Success | |
+| 22 | Add Product to cart | id = 25 <br/> amount = 13 | Error message | Not enough in stock | |
+| 23 | Add Product to cart | id = 215 <br/> amount = 3 | Error message | Product doesn't exist| |
+| 24 | Remove Product from cart | id = 25 | Product removed | Success | |
+| 25 | Remove Product from cart | id = 215 | Error message | Product not in cart | |
+| 26 | Sort Products | By name | Products sorted | Success | |
+| 27 | Sort Products | By id| Products sorted | Success | |
+| 28 | Sort Products | By quantity| Products sorted | Success | |
+
+
+
+
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
