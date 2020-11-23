@@ -7,7 +7,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram]https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
+![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
 
 ## Requirements
 ### Feature Stage 1 - User Output   
@@ -32,14 +32,14 @@ Once the basic menu is working then extend the menu to offer the following addit
 7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 8. **Quit** the application
 ## Program Design
-### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
-### UML: Class Diagram (10 marks)
+![Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
+
+![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
 ![UML: Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/Top-Level%20Package-full.png)   
 
-## Testing
+<h2><strong>Testing</strong></h2>
 
 ### Black Box Testing (10 marks)
 *The student complete the following black box tests*
@@ -78,24 +78,24 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+<h2><strong>Testing Files</strong> </h2>  
 
-[Test Add Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/add-method.txt)   
-[Test Rename Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/rename.txt)
-[Test Remove Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/remove.txt)
-[Test Deliver Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/deliver.txt)
-[Test Sell Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/sell.txt)
-[Test Print Low Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-low.txt)
-[Test Re-Stock Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/re-stock.txt)
-[Test Check Quantity Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/check-quantity.txt)
-[Test Print and Sort Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-and-sort-all-products.txt)
-[Test Basket ](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/basket-functions.txt)
-[Test Search Functions](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/search-functions.txt)
+[Test Add Product](https://github.com/andreicruceru95/Andr``eiCruceru-BlueJ/blob/master/app05-stock/testing/add-method.txt)<br>
+[Test Rename Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/rename.txt)<br>
+[Test Remove Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/remove.txt)<br>
+[Test Deliver Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/deliver.txt)<br>
+[Test Sell Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/sell.txt)<br>
+[Test Print Low Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-low.txt)<br>
+[Test Re-Stock Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/re-stock.txt)<br>
+[Test Check Quantity Product](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/check-quantity.txt)<br>
+[Test Print and Sort Products](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/print-and-sort-all-products.txt)<br>
+[Test Basket ](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/basket-functions.txt)<br>
+[Test Search Functions](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/search-functions.txt)<br>
 
 
-## Evaluation (10  Marks)
+````## Evaluation (10  Marks)
 
-<strong>Five Improvements:</strong>
+<h2><strong>Five Improvements:</strong></h2>
 <ol>
 <li>Add <strong>prices</strong> to each product</li>
 <li>Create an <strong>Invoice</strong> class, that will calculate the price, VAT and total price for each order. <strong>Round</strong> the total price to two decimals. Invoice No. will be a <strong>random</strong> six figures number.</li>
