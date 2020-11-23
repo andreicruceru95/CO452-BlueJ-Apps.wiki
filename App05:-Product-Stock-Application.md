@@ -93,10 +93,10 @@ Once the basic menu is working then extend the menu to offer the following addit
 [Test Search Functions](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/testing/search-functions.txt)<br>
 
 
-````## Evaluation (10  Marks)
+## Evaluation (10  Marks)
 
 <h2><strong>Five Improvements:</strong></h2>
-<ol>
+<ol>``
 <li>Add <strong>prices</strong> to each product</li>
 <li>Create an <strong>Invoice</strong> class, that will calculate the price, VAT and total price for each order. <strong>Round</strong> the total price to two decimals. Invoice No. will be a <strong>random</strong> six figures number.</li>
 <li>Create a <strong>Customers</strong> class representing a <strong>list</strong> of customer names that buy products</li>
