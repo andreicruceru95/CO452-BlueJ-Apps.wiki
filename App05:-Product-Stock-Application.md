@@ -7,6 +7,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
+
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
 
 ## Requirements
@@ -33,10 +34,13 @@ Once the basic menu is working then extend the menu to offer the following addit
 8. **Quit** the application
 ## Program Design
 
+<strong> Program Design</strong>
 ![Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
 
+<strong> Use Case Diagram</strong>
 ![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
+<strong> Class Diagram</strong>
 ![UML: Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/Top-Level%20Package-full.png)   
 
 <h2><strong>Testing</strong></h2>
