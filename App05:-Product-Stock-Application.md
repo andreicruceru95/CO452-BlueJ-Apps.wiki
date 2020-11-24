@@ -34,13 +34,14 @@ Once the basic menu is working then extend the menu to offer the following addit
 8. **Quit** the application
 ## Program Design
 
-<strong> Program Design</strong>
 ![Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
 
-<strong> Use Case Diagram</strong>
+##Use Case Diagram
+
 ![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
-<strong> Class Diagram</strong>
+##Class Diagram
+
 ![UML: Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/Top-Level%20Package-full.png)   
 
 <h2><strong>Testing</strong></h2>
