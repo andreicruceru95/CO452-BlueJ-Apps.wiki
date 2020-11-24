@@ -36,11 +36,11 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 ![Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/app05.jpg)
 
-##Use Case Diagram
+## Use Case Diagram
 
 ![UML: Use Case Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/UML%20case%20Diagram.jpg)
 
-##Class Diagram
+## Class Diagram
 
 ![UML: Class Diagram](https://github.com/andreicruceru95/AndreiCruceru-BlueJ/blob/master/app05-stock/.jpg/Top-Level%20Package-full.png)   
 
