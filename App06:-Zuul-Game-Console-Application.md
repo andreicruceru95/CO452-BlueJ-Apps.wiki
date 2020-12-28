@@ -12,7 +12,7 @@ There are a few soldiers and 'humans' in the fortress. They will communicate wit
 <ol>
 <li>An old lady will ask the player to find her missing husband remains
 
-(https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)</li>
+![Old Lady's Quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)</li>
 
 <li>A farmer will ask the player to kill the monsters that destroyed his farm</li>
 <li>A jeweller will ask the player to find some materials for his new projects</li>
